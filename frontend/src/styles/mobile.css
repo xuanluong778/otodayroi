@@ -1,0 +1,107 @@
+/* Mobile UX tokens & shared utilities */
+
+:root {
+  --touch-min: 44px;
+  --mobile-gutter: 16px;
+  --mobile-bottom-safe: env(safe-area-inset-bottom, 0px);
+}
+
+/* Minimum tap targets for primary actions */
+@media (max-width: 1023px) {
+  .car-card__cta,
+  .car-cta,
+  .filter-sheet__btn,
+  .cars-search-page__filter-btn,
+  .sticky-contact__actions .car-cta,
+  .home-header__mobile-menu a,
+  .home-header__mobile-menu button,
+  .admin-mobile-card__btn {
+    min-height: var(--touch-min);
+  }
+
+  .car-filter-form__chip {
+    min-height: 36px;
+    padding: 8px 12px;
+    font-size: 0.8125rem;
+  }
+
+  .car-filter-form__input,
+  .car-filter-form__select {
+    min-height: var(--touch-min);
+    font-size: 1rem;
+  }
+}
+
+/* Pricing mobile compare cards */
+.pricing-compare-mobile {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.pricing-compare-card {
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  background: #fff;
+  padding: 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.pricing-compare-card__head {
+  margin-bottom: 12px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.pricing-compare-card__list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.pricing-compare-card__list li {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 8px 0;
+  font-size: 0.875rem;
+  border-bottom: 1px solid #f8fafc;
+}
+
+.pricing-compare-card__list li span {
+  color: #64748b;
+}
+
+.pricing-compare-card__buy {
+  width: 100%;
+  margin-top: 14px;
+  min-height: var(--touch-min, 44px);
+  border: none;
+  border-radius: 10px;
+  background: #2563eb;
+  color: #fff;
+  font-weight: 700;
+  font-size: 0.9375rem;
+  cursor: pointer;
+}
+
+.pricing-compare-card__buy:disabled {
+  opacity: 0.6;
+}
+
+/* Seller dashboard mobile */
+@media (max-width: 767px) {
+  .seller-quick-actions__item {
+    min-height: var(--touch-min, 44px);
+  }
+
+  .seller-dashboard__header h1 {
+    font-size: 1.25rem;
+  }
+}
+
+/* Body scroll lock when overlay open */
+body.is-scroll-locked {
+  overflow: hidden;
+  touch-action: none;
+}
